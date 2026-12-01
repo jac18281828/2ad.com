@@ -1,3 +1,8 @@
+# 1.0.279 (2026-12-01)
+
+* 2ad: new post on the gman still life with cactus, with the gilded render shown in it
+* dependencies: eleven npm and devcontainer updates, among them aws-cdk-lib 2.278.0, aws-cdk 2.1149.0, eslint 10.16.0, prettier 3.10.1 and typescript-eslint 8.74.0; bun.lockb is regenerated to match
+
 # 1.0.278 (2026-11-17)
 
 * 2ad: the Infinite Maze post is dated November 17, and the modified stamp is gone
