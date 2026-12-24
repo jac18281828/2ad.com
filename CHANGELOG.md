@@ -1,3 +1,7 @@
+# 1.0.280 (2026-12-23)
+
+* 2ad: new post on the video "The digits a computer throws away", on finding the rounding errors in Newton's method to get thirty-two correct digits on MMIX
+
 # 1.0.279 (2026-12-01)
 
 * 2ad: new post on the gman still life with cactus, with the gilded render shown in it
