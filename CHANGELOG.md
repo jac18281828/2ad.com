@@ -1,3 +1,8 @@
+# 1.0.281 (2026-12-23)
+
+* kellycairns: new post "Feline Diabetes and the 2026 AAHA Guidelines" gathers dvm360's November 2026 Q&A with Dr. Cairns and its three videos
+* kellycairns: new post "Liver Disease, Cushing's and Polyarthritis at Fetch Charlotte" links two dvm360 videos from the 2025 conference; the Speaking page lists both posts under Watch and read
+
 # 1.0.280 (2026-12-23)
 
 * 2ad: new post on the video "The digits a computer throws away", on finding the rounding errors in Newton's method to get thirty-two correct digits on MMIX
