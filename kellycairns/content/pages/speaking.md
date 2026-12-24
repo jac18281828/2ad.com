@@ -72,6 +72,8 @@ These are starting points, not a fixed menu. Dr. Cairns adapts existing talks an
 * [Lessons From My Tech Teachers: Our Call to Action]({filename}/posts/2022/19.viticuskeynote22.md): keynote video, Viticus Group Annual Veterinary Technician Symposium
 * [10 steps to unlocking your secret superpower]({filename}/posts/2021/08.dvm360keynoteasenseofpurpose.md): dvm360's coverage of the Fetch keynote
 * [From a flicker to a flame]({filename}/posts/2021/09.dvm360keynotefromflickertoflame.md): dvm360 article on purpose in veterinary medicine
+* [Feline diabetes and the 2026 AAHA guidelines]({filename}/posts/2026/05.feline-diabetes-dvm360.md): dvm360 Q&A and interview videos
+* [Liver disease, Cushing's and polyarthritis]({filename}/posts/2025/06.fetch-charlotte-interviews.md): session preview videos, Fetch dvm360 Charlotte
 * [Celebrating the joy found in veterinary medicine]({filename}/posts/2025/01.findingthejoy.md): interview video, Fetch dvm360 Charlotte
 * [Meet Kelly Cairns]({filename}/posts/2021/12.instagramlive.md): Fetch dvm360 faculty introduction
 
