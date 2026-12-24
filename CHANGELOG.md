@@ -1,3 +1,7 @@
+# 1.0.282 (2026-12-24)
+
+* 2ad: "The digits a computer throws away" now reads "Newton's method"
+
 # 1.0.281 (2026-12-23)
 
 * kellycairns: new post "Feline Diabetes and the 2026 AAHA Guidelines" gathers dvm360's November 2026 Q&A with Dr. Cairns and its three videos
