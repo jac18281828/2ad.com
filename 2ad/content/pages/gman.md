@@ -2,10 +2,10 @@ title: GMAN
 slug: gman
 category: tech
 date: 2026-09-06
-modified: 2026-12-24
+modified: 2026-12-25
 summary: A RenderMan-compatible renderer with a path tracer, a ray tracer and a radiosity pass. Point it at a .rib file, get a picture.
 
-![A room in which a tilted table drops a glass vase, its flowers and water flying, as a small robot on six wheels braces against the table's edge, path-traced by gman]({static}/images/2026/gman-vase-hero.png)
+![A room in which a tilted table drops a teal vase, its flowers and water flying, as a small robot on six wheels braces against the table's edge, path-traced by gman]({static}/images/2026/gman-vase-hero.png)
 
 [GMAN](https://github.com/jac18281828/gman) is an open-source, RenderMan-compatible renderer. Point it at a `.rib` file and choose a renderer with `-r`. `gmanzbuffer` is the default preview. `gmanraytracer` adds shadows, reflection and refraction. `gmanpathtracer` adds light bounced off every surface and glossy reflection.
 
@@ -31,7 +31,7 @@ From the unpacked folder:
 gman -r gmanraytracer samples/vase.rib
 ```
 
-That writes `vase.png`, a ray-traced preview of the picture at the top of this page, in about a second.
+That writes `vase.png`, a ray-traced preview of the picture at the top of this page, in a few seconds.
 
 ### Path trace it
 
@@ -45,7 +45,7 @@ Option "pathtracer" "integer samples" [64]
 gman -r gmanpathtracer samples/vase.rib
 ```
 
-Sixty-four paths through each of the four subpixels follow the light as it bounces off the walls, floor and table. The path tracer renders on every core and takes about a minute on an Apple M3 Max. The picture at the top traces 256 paths, for half the grain.
+Sixty-four paths through each of the four subpixels follow the light as it bounces off the walls, floor and table. The path tracer renders on every core: about 40 seconds on a 64-core machine and one to two minutes on a laptop. The picture at the top traces 512 paths a subpixel, about five minutes on those 64 cores.
 
 ### Light it with area lights
 
