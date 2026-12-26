@@ -1,3 +1,7 @@
+# 1.0.284 (2026-12-25)
+
+* 2ad: the teapot on the gman page is a fresh gman 1.9.1 render at 2,048 samples a pixel
+
 # 1.0.283 (2026-12-25)
 
 * 2ad: the gman page now covers every release since 1.0.0: installs on Windows too, area lights from `samples/materials.rib`, radiosity with `gman --radiosity`, a one-sphere scene to poke, and the still life, Venus and teapot projects
