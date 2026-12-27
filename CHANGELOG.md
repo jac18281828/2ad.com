@@ -1,3 +1,8 @@
+# 1.0.285 (2026-12-27)
+
+* kellycairns: all 16 "19 Cats and Counting" posts now have an audio player and a short YouTube link; seven gain the player, nine gain the link and five swap a large embedded video for it
+* kellycairns: Holiday Décor and Cats is tagged dogs, Why is My Cat So Hungry? nutrition and Giving Our Cats Relief from the Heat wellness; two typos are fixed
+
 # 1.0.284 (2026-12-25)
 
 * 2ad: the teapot on the gman page is a fresh gman 1.9.1 render at 2,048 samples a pixel
