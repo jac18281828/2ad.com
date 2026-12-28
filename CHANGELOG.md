@@ -1,3 +1,8 @@
+# 1.0.286 (2026-12-28)
+
+* kellycairns: new look with bold Archivo headings, a deeper orange, a cooler dark gray sidebar and colored home page cards, in light and dark; post dates and the footer are easier to read
+* kellycairns: the home page keeps one button, "Get in touch"; the cards and the menu still link to Consulting and Speaking
+
 # 1.0.285 (2026-12-27)
 
 * kellycairns: all 16 "19 Cats and Counting" posts now have an audio player and a short YouTube link; seven gain the player, nine gain the link and five swap a large embedded video for it
