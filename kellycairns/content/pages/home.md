@@ -6,7 +6,7 @@ url:
 
 Dr. Kelly Cairns is a board-certified veterinary internal medicine specialist who helps colleges of veterinary medicine, veterinary hospitals and industry partners build better education, stronger clinical quality and the leaders who deliver care.
 
-[Consulting]({filename}consulting.md){: .kc-btn } [Speaking]({filename}speaking.md){: .kc-btn } [Get in touch]({filename}contact.md){: .kc-btn .kc-btn-primary }
+[Get in touch]({filename}contact.md){: .kc-btn .kc-btn-primary }
 
 ## At a glance
 

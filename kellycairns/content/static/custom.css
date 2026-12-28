@@ -1,11 +1,179 @@
-/* Home page: Flex sizes every page title as a large h1, which fills the
-   first screen of the landing page. Keep its headline smaller, and
-   balance its lines so it doesn't leave a short last line. */
-main h1#home {
-  font-size: 1.75em;
-  line-height: 1.25;
-  margin-bottom: 0.6em;
+/* Site look: one set of colors, with a second set for the dark theme.
+   --kc-link is for text; --kc-fill is for solid areas under white text. */
+body {
+  --kc-link: #c2410c;
+  --kc-link-hover: #93300a;
+  --kc-fill: #c2410c;
+  --kc-fill-hover: #93300a;
+  --kc-accent: #f26a1b;
+  --kc-heading: #1d2125;
+  --kc-side: #303438;
+  --kc-muted: #63686d;
+  --kc-card-2: #303438;
+  --kc-card-2-hover: #15181b;
+  --kc-card-3: #e3e5e7;
+  --kc-card-3-hover: #d3d6d9;
+  --kc-card-3-text: #26292c;
+  --kc-card-3-link: #a8370a;
+  --kc-strip: #eff0f1;
+  font-family: 'Archivo', 'Helvetica', 'Arial', sans-serif;
+}
+
+/* Flex's dark theme follows the visitor's system until they pick one in the
+   footer, which adds a class to body. Keep these two blocks the same. */
+@media (prefers-color-scheme: dark) {
+  body:not(.light-theme) {
+    background-color: #303438;
+    --kc-link: #ff9a5c;
+    --kc-link-hover: #ffc09a;
+    --kc-heading: #fff;
+    --kc-side: #1f2225;
+    --kc-muted: #b4b8bc;
+    --kc-card-2: #1b1d1f;
+    --kc-card-2-hover: #0d0e0f;
+    --kc-card-3: #50555a;
+    --kc-card-3-hover: #63696f;
+    --kc-card-3-text: #fff;
+    --kc-card-3-link: #ffc09a;
+    --kc-strip: #26282a;
+  }
+}
+
+body.dark-theme {
+  background-color: #303438;
+  --kc-link: #ff9a5c;
+  --kc-link-hover: #ffc09a;
+  --kc-heading: #fff;
+  --kc-side: #1f2225;
+  --kc-muted: #b4b8bc;
+  --kc-card-2: #1b1d1f;
+  --kc-card-2-hover: #0d0e0f;
+  --kc-card-3: #50555a;
+  --kc-card-3-hover: #63696f;
+  --kc-card-3-text: #fff;
+  --kc-card-3-link: #ffc09a;
+  --kc-strip: #26282a;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--kc-heading);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+h4,
+h5,
+h6 {
+  color: var(--kc-heading);
+  font-weight: 700;
+}
+
+main h1 {
+  font-size: 2.1em;
   text-wrap: balance;
+}
+
+main h2 {
+  font-size: 1.45em;
+}
+
+main h3 {
+  font-size: 1.25em;
+}
+
+main h4 {
+  font-size: 1.1em;
+}
+
+main article p,
+main article li {
+  line-height: 1.5;
+}
+
+/* Post dates and the footer: dark enough to read easily. */
+main article header p,
+main footer,
+main footer p {
+  color: var(--kc-muted);
+}
+
+main li::marker {
+  color: var(--kc-link);
+}
+
+main a {
+  color: var(--kc-link);
+}
+
+main a:hover {
+  color: var(--kc-link-hover);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--kc-accent);
+  outline-offset: 2px;
+}
+
+main a.btn,
+main .tag-cloud a {
+  background-color: var(--kc-fill);
+  color: #fff;
+}
+
+main a.btn:hover,
+main .tag-cloud a:hover {
+  background-color: var(--kc-fill-hover);
+  color: #fff;
+}
+
+/* Sidebar: an orange stripe across the top and a ring around the photo. */
+aside {
+  box-sizing: border-box;
+  border-top: 10px solid var(--kc-accent);
+  background-color: var(--kc-side);
+}
+
+aside h1 {
+  font-size: 1.75em;
+}
+
+aside h1 a {
+  color: #fff;
+}
+
+/* Keep each menu item whole when the menu wraps on phones. */
+@media (max-width: 767px) {
+  aside nav a {
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  aside h1 {
+    font-size: 1.25em;
+  }
+}
+
+aside div img {
+  box-sizing: border-box;
+  border: 4px solid var(--kc-accent);
+}
+
+/* Home page: the headline is a little larger than other page titles. */
+main h1#home {
+  font-size: 2.3em;
+  line-height: 1.1;
+  margin-bottom: 0.6em;
+}
+
+/* Phones: smaller titles, so they don't fill the screen. */
+@media (max-width: 767px) {
+  main h1,
+  main h1#home {
+    font-size: 1.75em;
+  }
 }
 
 /* Sidebar subtitle: her title, then her roles on one line, a little
@@ -19,11 +187,17 @@ main h1#home {
   white-space: nowrap;
 }
 
-/* Portrait tablets give the sidebar its narrowest width; shrink the
-   subtitle there so it still fits on two lines. */
+/* Tablets give the sidebar less width; shrink the subtitle there so it
+   still fits on two lines. */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .kc-subtitle {
+    font-size: 0.95em;
+  }
+}
+
 @media (min-width: 768px) and (max-width: 991px) {
   .kc-subtitle {
-    font-size: 0.8em;
+    font-size: 0.72em;
   }
 }
 
@@ -73,7 +247,7 @@ main h1#home {
   padding: 0.6em 1.4em;
   border: 0;
   border-radius: 4px;
-  background: #d9411e;
+  background: var(--kc-fill);
   color: #fff;
   font: inherit;
   font-weight: 600;
@@ -99,7 +273,7 @@ main h1#home {
 }
 
 .kc-contact-status.kc-error {
-  color: #d9411e;
+  color: var(--kc-link);
 }
 
 /* Spam trap: off screen for people, but bots that fill in every field find it. */
@@ -111,41 +285,36 @@ main h1#home {
   overflow: hidden;
 }
 
-/* Buttons: add {: .kc-btn } to a Markdown link for an outlined button in
-   the theme's orange, plus .kc-btn-primary for the solid one used for
-   "Get in touch". */
+/* Buttons: add {: .kc-btn } to a Markdown link for an outlined button,
+   plus .kc-btn-primary for the solid one used for "Get in touch". */
 a.kc-btn {
   display: inline-block;
   margin: 0.25em 0.5em 0.25em 0;
   padding: 0.5em 1.2em;
-  border: 2px solid #d9411e;
+  border: 2px solid var(--kc-link);
   border-radius: 4px;
-  color: #d9411e;
+  color: var(--kc-link);
   font-weight: 600;
   line-height: 1.3;
   text-decoration: none;
 }
 
 a.kc-btn:hover,
-a.kc-btn:focus {
-  background: #d9411e;
-  color: #fff;
-}
-
+a.kc-btn:focus,
 a.kc-btn.kc-btn-primary {
-  background: #d9411e;
+  border-color: var(--kc-fill);
+  background: var(--kc-fill);
   color: #fff;
 }
 
 a.kc-btn.kc-btn-primary:hover,
 a.kc-btn.kc-btn-primary:focus {
-  background: #b8351a;
-  border-color: #b8351a;
+  border-color: var(--kc-fill-hover);
+  background: var(--kc-fill-hover);
 }
 
 /* Home page cards: three side by side, stacking on narrow screens. Each
-   card is one link. Transparent fill and a soft border suit both the
-   light and dark themes. */
+   card is one link, in its own color: orange, dark gray, light gray. */
 .kc-cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(13em, 1fr));
@@ -157,22 +326,21 @@ a.kc-card {
   display: flex;
   flex-direction: column;
   padding: 1.1em 1.2em;
-  border: 1px solid rgba(128, 128, 128, 0.35);
-  border-top: 3px solid #d9411e;
   border-radius: 4px;
-  color: inherit;
+  background: var(--kc-fill);
+  color: #fff;
   text-decoration: none;
 }
 
 a.kc-card:hover,
 a.kc-card:focus {
-  border-color: #d9411e;
+  background: var(--kc-fill-hover);
+  color: #fff;
 }
 
 a.kc-card h3 {
   margin: 0 0 0.4em;
-  font-size: 1.15em;
-  font-weight: 600;
+  color: inherit;
 }
 
 a.kc-card p {
@@ -181,15 +349,43 @@ a.kc-card p {
 }
 
 a.kc-card .kc-card-link {
-  color: #d9411e;
   font-weight: 600;
+}
+
+a.kc-card:nth-child(2) {
+  background: var(--kc-card-2);
+}
+
+a.kc-card:nth-child(2):hover,
+a.kc-card:nth-child(2):focus {
+  background: var(--kc-card-2-hover);
+}
+
+a.kc-card:nth-child(2) .kc-card-link {
+  color: #ffa566;
+}
+
+a.kc-card:nth-child(3) {
+  background: var(--kc-card-3);
+  color: var(--kc-card-3-text);
+}
+
+a.kc-card:nth-child(3):hover,
+a.kc-card:nth-child(3):focus {
+  background: var(--kc-card-3-hover);
+}
+
+a.kc-card:nth-child(3) .kc-card-link {
+  color: var(--kc-card-3-link);
 }
 
 /* "As featured in" row of outlet names, separated by dots. */
 .kc-featured {
   margin: 1.5em 0;
+  padding: 1em;
+  border-radius: 4px;
+  background: var(--kc-strip);
   text-align: center;
-  opacity: 0.85;
 }
 
 .kc-featured span + span::before {

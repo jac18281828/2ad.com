@@ -10,7 +10,7 @@ SITENAME = u'Kelly Cairns DVM MS DACVIM'
 SITEURL = u'https://kellycairns.com'
 
 THEME = 'themes/Flex'
-CUSTOM_CSS = 'static/custom.css?v=8'
+CUSTOM_CSS = 'static/custom.css?v=9'
 
 # Site templates that replace the theme's: partial/footer.html adds a note above the copyright line,
 # and partial/copyright.html adds "All rights reserved." (no CC_LICENSE, so the footer uses it).
