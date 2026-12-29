@@ -1,3 +1,9 @@
+# 1.0.287 (2026-12-28)
+
+* kellycairns: the About page is shorter and puts current work before past work
+* kellycairns: three posts lose a dvm360 logo that no longer loads
+* kellycairns: two 2021 posts are retired, the Pathway Vet Alliance name change and a December 2021 webinar; the WGN Radio and "Meet Kelly Cairns" posts lose the Thrive logo
+
 # 1.0.286 (2026-12-28)
 
 * kellycairns: new look with bold Archivo headings, a deeper orange, a cooler dark gray sidebar and colored home page cards, in light and dark; post dates and the footer are easier to read
